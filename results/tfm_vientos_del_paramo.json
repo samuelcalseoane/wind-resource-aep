@@ -1,0 +1,54 @@
+{
+  "periodo": [
+    "2015-01-01",
+    "2024-12-31"
+  ],
+  "punto_era5": [
+    42.25,
+    -3.75
+  ],
+  "cota_m": 976.0,
+  "alpha": 0.1967,
+  "viento_medio_buje_ms": 5.976,
+  "weibull": {
+    "k": 2.274,
+    "c": 6.738
+  },
+  "densidad_media": 1.0981,
+  "horas_brutas_densidad_estandar": 3243,
+  "horas_brutas": 3006,
+  "horas_brutas_weibull": 2996,
+  "horas_netas": 2647,
+  "perdidas": {
+    "wake": 0.07,
+    "availability": 0.014,
+    "electrical": 0.02,
+    "other": 0.02
+  },
+  "tfm": {
+    "Tabla 2 · recurso eólico (bruta)": 3867,
+    "Cap. 11 · contaminación evitada (neta)": 3665,
+    "Cap. 16 · estudio económico": 3396
+  },
+  "tfm_viento_implicito_ms": {
+    "Tabla 2 · recurso eólico (bruta)": 6.68,
+    "Cap. 11 · contaminación evitada (neta)": 6.44,
+    "Cap. 16 · estudio económico": 6.15
+  },
+  "economia": {
+    "Hipótesis del TFM": {
+      "energia_mwh": 66969,
+      "tir": 0.1186,
+      "van_eur": 6611537,
+      "payback_anios": 13.1,
+      "precio_minimo_eur_mwh": 43.5
+    },
+    "Producción neta ERA5": {
+      "energia_mwh": 52937,
+      "tir": 0.0884,
+      "van_eur": 1351007,
+      "payback_anios": 18.0,
+      "precio_minimo_eur_mwh": 49.1
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Caché de descargas de ERA5 (se regenera con los comandos)
+data/cache/*
+!data/cache/.gitkeep

@@ -1,0 +1,1354 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.25,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 5.0,
+    "viento_buje_ms": 8.17,
+    "weibull_k": 2.0,
+    "densidad_kgm3": 1.216,
+    "factor_capacidad_bruto": 0.5766,
+    "horas_equivalentes_brutas": 5054,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 194.0,
+    "viento_buje_ms": 7.34,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.193,
+    "factor_capacidad_bruto": 0.5081,
+    "horas_equivalentes_brutas": 4454,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 25.0,
+    "viento_buje_ms": 7.3,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.213,
+    "factor_capacidad_bruto": 0.4998,
+    "horas_equivalentes_brutas": 4381,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 283.0,
+    "viento_buje_ms": 7.04,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.181,
+    "factor_capacidad_bruto": 0.4835,
+    "horas_equivalentes_brutas": 4238,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 441.0,
+    "viento_buje_ms": 6.72,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.163,
+    "factor_capacidad_bruto": 0.4386,
+    "horas_equivalentes_brutas": 3845,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 289.0,
+    "viento_buje_ms": 6.65,
+    "weibull_k": 1.97,
+    "densidad_kgm3": 1.181,
+    "factor_capacidad_bruto": 0.4377,
+    "horas_equivalentes_brutas": 3837,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 52.0,
+    "viento_buje_ms": 6.35,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.207,
+    "factor_capacidad_bruto": 0.4074,
+    "horas_equivalentes_brutas": 3571,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 657.0,
+    "viento_buje_ms": 6.43,
+    "weibull_k": 2.03,
+    "densidad_kgm3": 1.138,
+    "factor_capacidad_bruto": 0.4051,
+    "horas_equivalentes_brutas": 3551,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 404.0,
+    "viento_buje_ms": 6.28,
+    "weibull_k": 1.94,
+    "densidad_kgm3": 1.167,
+    "factor_capacidad_bruto": 0.3996,
+    "horas_equivalentes_brutas": 3503,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 595.0,
+    "viento_buje_ms": 6.28,
+    "weibull_k": 1.92,
+    "densidad_kgm3": 1.146,
+    "factor_capacidad_bruto": 0.3921,
+    "horas_equivalentes_brutas": 3437,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 234.0,
+    "viento_buje_ms": 6.1,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.187,
+    "factor_capacidad_bruto": 0.3792,
+    "horas_equivalentes_brutas": 3324,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 434.0,
+    "viento_buje_ms": 6.0,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.164,
+    "factor_capacidad_bruto": 0.3648,
+    "horas_equivalentes_brutas": 3197,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 96.0,
+    "viento_buje_ms": 5.93,
+    "weibull_k": 1.83,
+    "densidad_kgm3": 1.201,
+    "factor_capacidad_bruto": 0.3629,
+    "horas_equivalentes_brutas": 3181,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 386.0,
+    "viento_buje_ms": 5.97,
+    "weibull_k": 2.03,
+    "densidad_kgm3": 1.169,
+    "factor_capacidad_bruto": 0.3571,
+    "horas_equivalentes_brutas": 3131,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 720.0,
+    "viento_buje_ms": 6.01,
+    "weibull_k": 2.07,
+    "densidad_kgm3": 1.132,
+    "factor_capacidad_bruto": 0.3555,
+    "horas_equivalentes_brutas": 3117,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 588.0,
+    "viento_buje_ms": 5.82,
+    "weibull_k": 1.86,
+    "densidad_kgm3": 1.146,
+    "factor_capacidad_bruto": 0.3466,
+    "horas_equivalentes_brutas": 3039,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 408.0,
+    "viento_buje_ms": 5.77,
+    "weibull_k": 1.85,
+    "densidad_kgm3": 1.167,
+    "factor_capacidad_bruto": 0.3424,
+    "horas_equivalentes_brutas": 3001,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 499.0,
+    "viento_buje_ms": 5.65,
+    "weibull_k": 1.78,
+    "densidad_kgm3": 1.157,
+    "factor_capacidad_bruto": 0.3301,
+    "horas_equivalentes_brutas": 2893,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 86.0,
+    "viento_buje_ms": 5.6,
+    "weibull_k": 1.75,
+    "densidad_kgm3": 1.205,
+    "factor_capacidad_bruto": 0.33,
+    "horas_equivalentes_brutas": 2893,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 588.0,
+    "viento_buje_ms": 5.69,
+    "weibull_k": 2.04,
+    "densidad_kgm3": 1.146,
+    "factor_capacidad_bruto": 0.3219,
+    "horas_equivalentes_brutas": 2821,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 150.0,
+    "viento_buje_ms": 5.56,
+    "weibull_k": 1.95,
+    "densidad_kgm3": 1.196,
+    "factor_capacidad_bruto": 0.3202,
+    "horas_equivalentes_brutas": 2807,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 338.0,
+    "viento_buje_ms": 5.64,
+    "weibull_k": 2.04,
+    "densidad_kgm3": 1.174,
+    "factor_capacidad_bruto": 0.3185,
+    "horas_equivalentes_brutas": 2792,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 467.0,
+    "viento_buje_ms": 5.47,
+    "weibull_k": 1.91,
+    "densidad_kgm3": 1.16,
+    "factor_capacidad_bruto": 0.3028,
+    "horas_equivalentes_brutas": 2655,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 40.0,
+    "viento_buje_ms": 5.36,
+    "weibull_k": 1.8,
+    "densidad_kgm3": 1.208,
+    "factor_capacidad_bruto": 0.2992,
+    "horas_equivalentes_brutas": 2623,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 570.0,
+    "viento_buje_ms": 5.44,
+    "weibull_k": 2.04,
+    "densidad_kgm3": 1.148,
+    "factor_capacidad_bruto": 0.2905,
+    "horas_equivalentes_brutas": 2547,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 284.0,
+    "viento_buje_ms": 5.24,
+    "weibull_k": 1.73,
+    "densidad_kgm3": 1.182,
+    "factor_capacidad_bruto": 0.2887,
+    "horas_equivalentes_brutas": 2531,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.75,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 343.0,
+    "viento_buje_ms": 5.3,
+    "weibull_k": 1.89,
+    "densidad_kgm3": 1.173,
+    "factor_capacidad_bruto": 0.2846,
+    "horas_equivalentes_brutas": 2495,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 676.0,
+    "viento_buje_ms": 5.22,
+    "weibull_k": 1.79,
+    "densidad_kgm3": 1.136,
+    "factor_capacidad_bruto": 0.2779,
+    "horas_equivalentes_brutas": 2436,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     43.5
+    ]
+   },
+   "properties": {
+    "cota_m": 131.0,
+    "viento_buje_ms": 5.05,
+    "weibull_k": 1.73,
+    "densidad_kgm3": 1.199,
+    "factor_capacidad_bruto": 0.2729,
+    "horas_equivalentes_brutas": 2392,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 585.0,
+    "viento_buje_ms": 5.18,
+    "weibull_k": 1.99,
+    "densidad_kgm3": 1.146,
+    "factor_capacidad_bruto": 0.2615,
+    "horas_equivalentes_brutas": 2292,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 550.0,
+    "viento_buje_ms": 5.06,
+    "weibull_k": 1.9,
+    "densidad_kgm3": 1.149,
+    "factor_capacidad_bruto": 0.2531,
+    "horas_equivalentes_brutas": 2219,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 708.0,
+    "viento_buje_ms": 4.93,
+    "weibull_k": 1.89,
+    "densidad_kgm3": 1.132,
+    "factor_capacidad_bruto": 0.2376,
+    "horas_equivalentes_brutas": 2083,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 509.0,
+    "viento_buje_ms": 4.8,
+    "weibull_k": 1.74,
+    "densidad_kgm3": 1.155,
+    "factor_capacidad_bruto": 0.2373,
+    "horas_equivalentes_brutas": 2080,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 810.0,
+    "viento_buje_ms": 4.82,
+    "weibull_k": 1.97,
+    "densidad_kgm3": 1.121,
+    "factor_capacidad_bruto": 0.2175,
+    "horas_equivalentes_brutas": 1907,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 569.0,
+    "viento_buje_ms": 4.72,
+    "weibull_k": 1.93,
+    "densidad_kgm3": 1.147,
+    "factor_capacidad_bruto": 0.2133,
+    "horas_equivalentes_brutas": 1870,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 519.0,
+    "viento_buje_ms": 4.67,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.152,
+    "factor_capacidad_bruto": 0.2064,
+    "horas_equivalentes_brutas": 1809,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 619.0,
+    "viento_buje_ms": 4.62,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.141,
+    "factor_capacidad_bruto": 0.1994,
+    "horas_equivalentes_brutas": 1748,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 496.0,
+    "viento_buje_ms": 4.44,
+    "weibull_k": 1.9,
+    "densidad_kgm3": 1.154,
+    "factor_capacidad_bruto": 0.1883,
+    "horas_equivalentes_brutas": 1651,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 348.0,
+    "viento_buje_ms": 4.41,
+    "weibull_k": 1.83,
+    "densidad_kgm3": 1.171,
+    "factor_capacidad_bruto": 0.1864,
+    "horas_equivalentes_brutas": 1634,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     43.25
+    ]
+   },
+   "properties": {
+    "cota_m": 884.0,
+    "viento_buje_ms": 4.18,
+    "weibull_k": 1.69,
+    "densidad_kgm3": 1.113,
+    "factor_capacidad_bruto": 0.1727,
+    "horas_equivalentes_brutas": 1514,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 712.0,
+    "viento_buje_ms": 4.18,
+    "weibull_k": 1.8,
+    "densidad_kgm3": 1.126,
+    "factor_capacidad_bruto": 0.1639,
+    "horas_equivalentes_brutas": 1436,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 764.0,
+    "viento_buje_ms": 4.26,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.125,
+    "factor_capacidad_bruto": 0.1609,
+    "horas_equivalentes_brutas": 1411,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 102.0,
+    "viento_buje_ms": 4.09,
+    "weibull_k": 1.83,
+    "densidad_kgm3": 1.199,
+    "factor_capacidad_bruto": 0.1582,
+    "horas_equivalentes_brutas": 1387,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 335.0,
+    "viento_buje_ms": 4.15,
+    "weibull_k": 1.94,
+    "densidad_kgm3": 1.172,
+    "factor_capacidad_bruto": 0.1558,
+    "horas_equivalentes_brutas": 1366,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 422.0,
+    "viento_buje_ms": 4.08,
+    "weibull_k": 1.89,
+    "densidad_kgm3": 1.162,
+    "factor_capacidad_bruto": 0.1486,
+    "horas_equivalentes_brutas": 1302,
+    "costera": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 502.0,
+    "viento_buje_ms": 3.92,
+    "weibull_k": 1.95,
+    "densidad_kgm3": 1.153,
+    "factor_capacidad_bruto": 0.1313,
+    "horas_equivalentes_brutas": 1151,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 843.0,
+    "viento_buje_ms": 3.92,
+    "weibull_k": 1.87,
+    "densidad_kgm3": 1.116,
+    "factor_capacidad_bruto": 0.1299,
+    "horas_equivalentes_brutas": 1139,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 730.0,
+    "viento_buje_ms": 3.95,
+    "weibull_k": 1.95,
+    "densidad_kgm3": 1.126,
+    "factor_capacidad_bruto": 0.1298,
+    "horas_equivalentes_brutas": 1138,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 1161.0,
+    "viento_buje_ms": 3.94,
+    "weibull_k": 1.91,
+    "densidad_kgm3": 1.077,
+    "factor_capacidad_bruto": 0.1265,
+    "horas_equivalentes_brutas": 1109,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 820.0,
+    "viento_buje_ms": 3.78,
+    "weibull_k": 1.8,
+    "densidad_kgm3": 1.115,
+    "factor_capacidad_bruto": 0.1254,
+    "horas_equivalentes_brutas": 1099,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 444.0,
+    "viento_buje_ms": 3.84,
+    "weibull_k": 1.92,
+    "densidad_kgm3": 1.16,
+    "factor_capacidad_bruto": 0.1251,
+    "horas_equivalentes_brutas": 1096,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 254.0,
+    "viento_buje_ms": 3.79,
+    "weibull_k": 1.89,
+    "densidad_kgm3": 1.179,
+    "factor_capacidad_bruto": 0.1249,
+    "horas_equivalentes_brutas": 1095,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     43.0
+    ]
+   },
+   "properties": {
+    "cota_m": 1515.0,
+    "viento_buje_ms": 3.86,
+    "weibull_k": 1.85,
+    "densidad_kgm3": 1.044,
+    "factor_capacidad_bruto": 0.1234,
+    "horas_equivalentes_brutas": 1081,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 681.0,
+    "viento_buje_ms": 3.74,
+    "weibull_k": 1.89,
+    "densidad_kgm3": 1.13,
+    "factor_capacidad_bruto": 0.1168,
+    "horas_equivalentes_brutas": 1024,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 777.0,
+    "viento_buje_ms": 3.81,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.122,
+    "factor_capacidad_bruto": 0.115,
+    "horas_equivalentes_brutas": 1009,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 911.0,
+    "viento_buje_ms": 3.78,
+    "weibull_k": 1.95,
+    "densidad_kgm3": 1.106,
+    "factor_capacidad_bruto": 0.1148,
+    "horas_equivalentes_brutas": 1006,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 659.0,
+    "viento_buje_ms": 3.7,
+    "weibull_k": 1.92,
+    "densidad_kgm3": 1.134,
+    "factor_capacidad_bruto": 0.1134,
+    "horas_equivalentes_brutas": 994,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 703.0,
+    "viento_buje_ms": 3.59,
+    "weibull_k": 1.79,
+    "densidad_kgm3": 1.128,
+    "factor_capacidad_bruto": 0.1127,
+    "horas_equivalentes_brutas": 988,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.75,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 800.0,
+    "viento_buje_ms": 3.76,
+    "weibull_k": 2.01,
+    "densidad_kgm3": 1.119,
+    "factor_capacidad_bruto": 0.1113,
+    "horas_equivalentes_brutas": 976,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     41.75
+    ]
+   },
+   "properties": {
+    "cota_m": 410.0,
+    "viento_buje_ms": 3.58,
+    "weibull_k": 1.84,
+    "densidad_kgm3": 1.161,
+    "factor_capacidad_bruto": 0.1109,
+    "horas_equivalentes_brutas": 972,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 1167.0,
+    "viento_buje_ms": 3.73,
+    "weibull_k": 1.91,
+    "densidad_kgm3": 1.077,
+    "factor_capacidad_bruto": 0.1105,
+    "horas_equivalentes_brutas": 969,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 1056.0,
+    "viento_buje_ms": 3.74,
+    "weibull_k": 1.96,
+    "densidad_kgm3": 1.092,
+    "factor_capacidad_bruto": 0.1101,
+    "horas_equivalentes_brutas": 965,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 1093.0,
+    "viento_buje_ms": 3.75,
+    "weibull_k": 1.97,
+    "densidad_kgm3": 1.088,
+    "factor_capacidad_bruto": 0.1092,
+    "horas_equivalentes_brutas": 957,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.25,
+     42.0
+    ]
+   },
+   "properties": {
+    "cota_m": 1034.0,
+    "viento_buje_ms": 3.66,
+    "weibull_k": 1.92,
+    "densidad_kgm3": 1.094,
+    "factor_capacidad_bruto": 0.1037,
+    "horas_equivalentes_brutas": 909,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 703.0,
+    "viento_buje_ms": 3.59,
+    "weibull_k": 1.93,
+    "densidad_kgm3": 1.13,
+    "factor_capacidad_bruto": 0.1019,
+    "horas_equivalentes_brutas": 894,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 1153.0,
+    "viento_buje_ms": 3.57,
+    "weibull_k": 1.97,
+    "densidad_kgm3": 1.08,
+    "factor_capacidad_bruto": 0.0936,
+    "horas_equivalentes_brutas": 821,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     42.75
+    ]
+   },
+   "properties": {
+    "cota_m": 992.0,
+    "viento_buje_ms": 3.42,
+    "weibull_k": 1.97,
+    "densidad_kgm3": 1.098,
+    "factor_capacidad_bruto": 0.0853,
+    "horas_equivalentes_brutas": 748,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 923.0,
+    "viento_buje_ms": 3.37,
+    "weibull_k": 1.98,
+    "densidad_kgm3": 1.104,
+    "factor_capacidad_bruto": 0.0798,
+    "horas_equivalentes_brutas": 700,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 1513.0,
+    "viento_buje_ms": 3.24,
+    "weibull_k": 1.93,
+    "densidad_kgm3": 1.043,
+    "factor_capacidad_bruto": 0.0692,
+    "horas_equivalentes_brutas": 606,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     42.25
+    ]
+   },
+   "properties": {
+    "cota_m": 1528.0,
+    "viento_buje_ms": 3.27,
+    "weibull_k": 2.04,
+    "densidad_kgm3": 1.039,
+    "factor_capacidad_bruto": 0.0659,
+    "horas_equivalentes_brutas": 578,
+    "costera": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.75,
+     42.5
+    ]
+   },
+   "properties": {
+    "cota_m": 511.0,
+    "viento_buje_ms": 3.06,
+    "weibull_k": 1.94,
+    "densidad_kgm3": 1.15,
+    "factor_capacidad_bruto": 0.0641,
+    "horas_equivalentes_brutas": 562,
+    "costera": false
+   }
+  }
+ ]
+}
